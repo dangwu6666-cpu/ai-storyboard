@@ -1,0 +1,5 @@
+{
+  "name": "AI Storyboard Assistant",
+  "description": "An AI-powered tool that generates detailed storyboards from scripts, including camera movements, shot types, audio, and actions, with strict duration constraints.",
+  "requestFramePermissions": []
+}
